@@ -1,1 +1,20 @@
 @import "tailwindcss";
+@theme {
+  --color-lamaSky: #C3EBFA;
+  --color-lamaSkyLight: #EDF9FD;
+  --color-lamaPurple: #CFCEFF;
+  --color-lamaPurpleLight: #F1F0FF;
+  --color-lamaYellow: #FAE27C;
+  --color-lamaYellowLight: #FEFCE8;
+}
+
+
+/* 
+// Background Color
+<div className="bg-lamaSky">...</div>
+
+// Text Color
+<p className="text-lamaPurple">...</p>
+
+// Border Color
+<div className="border border-lamaYellow">...</div> */

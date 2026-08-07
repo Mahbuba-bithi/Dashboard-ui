@@ -24,6 +24,7 @@ export default function DashboardLayout
     {/* RIGHT */}
     <div className="w-[86%] md:w-[92%] lg:w-[86%] xl:w-[86%] bg-[#f7f8fa overflow-scroll]">
       <Navbar/>
+      {children}
     </div>
     </div>
   );
