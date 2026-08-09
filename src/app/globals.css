@@ -8,6 +8,17 @@
   --color-lamaYellowLight: #FEFCE8;
 }
 
+.react-calender{
+  width: 100% !important;
+  border: none;
+  font-family: inter sans-serif;
+
+
+}
+.react-calendar__tile--active {
+  background-color: #681ce1 !important;
+}
+
 
 /* 
 // Background Color

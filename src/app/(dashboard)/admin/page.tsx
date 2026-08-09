@@ -1,3 +1,4 @@
+import Announcement from '@/components/Announcements'
 import AttendanceChart from '@/components/AttendanceChart'
 import CountChart from '@/components/CountChart'
 import EventCalender from '@/components/EventCalender'
@@ -7,10 +8,10 @@ import React from 'react'
 
 const AdminPage = () => {
   return (
-    <div className='p-4 flex gap-4 flex-row md:flex-row'>
+    <div className='h-[calc(100vh-5rem)] min-h-0 overflow-hidden p-4 flex flex-col lg:flex-row items-stretch gap-4'>
       
            {/* left side */}
-      <div className='w-full lg:w-2/3 min-w-0 flex flex-col gap-8'>
+      <div className='w-full lg:w-2/3 min-w-0 min-h-0 flex flex-col gap-8 lg:h-full'>
       {/* Usercards */}
      
       <div className='flex gap-4 justify-between flex-wrap'>
@@ -21,19 +22,19 @@ const AdminPage = () => {
        </div>
       
        {/* middle chart */}
-       <div className='flex flex-col gap-8'>
-         <div className='flex gap-4 flex-col lg:flex-row'>
+      <div className='flex flex-1 min-h-0 flex-col gap-8 overflow-y-auto pr-2'>
+        <div className='flex gap-4 flex-col lg:flex-row items-stretch'>
          {/* count chart */}
-      <div className='w-full lg:w-1/3 h-100'>
+      <div className='w-full lg:w-1/3 min-h-[25rem]'>
        <CountChart/>
        </div>
           {/* attendence chart */}
-          <div className='w-full lg:w-2/3 h-100'>
+         <div className='w-full lg:w-2/3 min-h-[25rem]'>
           <AttendanceChart/>
           </div>
          </div>
        {/* bottom chart */}
-        <div className='w-full h-100'>
+        <div className='w-full flex-1 min-h-[25rem]'>
          <FinanceChart/>
         </div>
       </div>
@@ -41,8 +42,9 @@ const AdminPage = () => {
 
 
        {/* right side */}
-      <div className='w-full lg:w-1/3 flex flex-col gap-8'>
+      <div className='w-full lg:w-1/3 min-h-0 flex flex-col gap-8 overflow-y-auto pr-2'>
        <EventCalender/>
+       <Announcement/>
       </div>
 
 
